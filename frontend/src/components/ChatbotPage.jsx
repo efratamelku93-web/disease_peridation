@@ -9,6 +9,7 @@ export default function ChatbotPage({
   toggleSymptom,
   clearSelected,
   messages,
+
   chatSessions,
   activeChatId,
   loading,
